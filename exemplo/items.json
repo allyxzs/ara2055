@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "E-bike",
+      "speed_kmh": 25,
+      "emissions_g_km": 5,
+      "cost_per_km": 0.2
+    },
+    {
+      "name": "Tram",
+      "speed_kmh": 35,
+      "emissions_g_km": 30,
+      "cost_per_km": 0.6
+    },
+    {
+      "name": "Bus rapid transit",
+      "speed_kmh": 30,
+      "emissions_g_km": 55,
+      "cost_per_km": 0.4
+    },
+    {
+      "name": "Robotaxi",
+      "speed_kmh": 40,
+      "emissions_g_km": 120,
+      "cost_per_km": 1.8
+    },
+    {
+      "name": "Walking",
+      "speed_kmh": 5,
+      "emissions_g_km": 0,
+      "cost_per_km": 0.0
+    },
+    {
+      "name": "Regional train",
+      "speed_kmh": 90,
+      "emissions_g_km": 40,
+      "cost_per_km": 0.5
+    }
+  ]
+}
