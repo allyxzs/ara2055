@@ -1,0 +1,18 @@
+[package]
+name = "ara2055"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 2055 Future Mobility Atlas - local, trilingual EN/PT/ES, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara2055"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara2055"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
